@@ -16,4 +16,4 @@ export default function ChatBubble({ text, isMe }) {
       <Text style={{ color: isMe ? "white" : "black" }}>{text}</Text>
     </View>
   );
-}
+}console('ChatBubble ChatScreen Comment'); ChatScreen.js Comment.js
